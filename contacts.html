@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Контакти - Diamond</title>
+  <link rel="stylesheet" href="styles/index.css">
+</head>
+
+<body>
+  <table class="layout-table">
+    <tr>
+      <td colspan="2" class="header">
+        <div class="logo-section">
+          <div class="logo">💎 DIAMOND</div>
+          <p class="tagline">Ювелірна Майстерня Преміум-Класу</p>
+        </div>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" class="navigation">
+        <nav>
+          <a href="index.html">Головна</a>
+          <a href="services.html">Послуги</a>
+          <a href="contacts.html" class="active">Контакти</a>
+          <a href="about_block.html">Про нас</a>
+        </nav>
+      </td>
+    </tr>
+
+    <tr>
+      <td class="main-content" colspan="2">
+        <h1>Контакти та Замовлення</h1>
+
+        <table class="contact-layout">
+          <tr>
+            <td class="contact-info">
+              <h2>Зв'яжіться з нами</h2>
+              <div class="info-block">
+                <h3>📍 Адреса</h3>
+                <p>вул. Хрещатик, 1<br>Київ, 01001<br>Україна</p>
+              </div>
+
+              <div class="info-block">
+                <h3>📞 Телефони</h3>
+                <p>+380 (67) 123-45-67<br>+380 (95) 987-65-43</p>
+              </div>
+
+              <div class="info-block">
+                <h3>📧 Email</h3>
+                <p>info@diamond.ua<br>orders@diamond.ua</p>
+              </div>
+
+              <div class="info-block">
+                <h3>🕐 Години роботи</h3>
+                <p>Понеділок - П'ятниця: 10:00 - 20:00<br>
+                  Субота - Неділя: 11:00 - 18:00</p>
+              </div>
+            </td>
+
+            <td class="order-form">
+              <h2>Форма замовлення / відгуку</h2>
+              <form action="#" method="post">
+                <table class="form-table">
+                  <tr>
+                    <td><label for="name">Ім'я *</label></td>
+                    <td><input type="text" id="name" name="name" required placeholder="Ваше ім'я"></td>
+                  </tr>
+                  <tr>
+                    <td><label for="phone">Телефон *</label></td>
+                    <td><input type="tel" id="phone" name="phone" required placeholder="+380 (XX) XXX-XX-XX"></td>
+                  </tr>
+                  <tr>
+                    <td><label for="email">Email *</label></td>
+                    <td><input type="email" id="email" name="email" required placeholder="your@email.com"></td>
+                  </tr>
+                  <tr>
+                    <td><label for="service">Тип послуги</label></td>
+                    <td>
+                      <select id="service" name="service">
+                        <option value="">Оберіть послугу</option>
+                        <option value="manufacture">Виготовлення прикрас</option>
+                        <option value="repair">Ремонт виробів</option>
+                        <option value="cutting">Огранка діамантів</option>
+                        <option value="collection">Дизайнерські колекції</option>
+                        <option value="consultation">Консультація</option>
+                      </select>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td><label for="budget">Бюджет (грн)</label></td>
+                    <td><input type="number" id="budget" name="budget" min="0" placeholder="Орієнтовний бюджет"></td>
+                  </tr>
+                  <tr>
+                    <td><label for="message">Повідомлення *</label></td>
+                    <td><textarea id="message" name="message" rows="5" required
+                        placeholder="Опишіть ваше замовлення або залишіть відгук"></textarea></td>
+                  </tr>
+                  <tr>
+                    <td colspan="2">
+                      <label>
+                        <input type="checkbox" name="agree" required>
+                        Я погоджуюсь з обробкою персональних даних
+                      </label>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td colspan="2" style="text-align: center;">
+                      <button type="submit" class="submit-btn">Надіслати замовлення</button>
+                      <button type="reset" class="reset-btn">Очистити форму</button>
+                    </td>
+                  </tr>
+                </table>
+              </form>
+            </td>
+          </tr>
+        </table>
+
+        <div class="additional-info">
+          <h2>Додаткова інформація</h2>
+          <p>Ми працюємо з індивідуальними замовленнями та гарантуємо конфіденційність ваших даних. Наші фахівці
+            зв'яжуться з вами протягом 24 годин після отримання заявки.</p>
+          <p><strong>Способи оплати:</strong> готівка, банківська картка, безготівковий розрахунок, розстрочка.</p>
+        </div>
+      </td>
+    </tr>
+
+    <tr>
+      <td colspan="2" class="footer">
+        <div class="footer-content">
+          <div class="footer-section">
+            <p>© 2025 Базилевич Милана</p>
+          </div>
+          <div class="footer-section">
+            <p><strong>Телефони:</strong></p>
+            <p>📞 +380 (67) 123-45-67</p>
+            <p>📞 +380 (95) 987-65-43</p>
+          </div>
+          <div class="footer-section">
+            <p><strong>Соціальні мережі:</strong></p>
+            <div class="social-links">
+              <a href="#" target="_blank">Facebook</a>
+              <a href="#" target="_blank">Instagram</a>
+              <a href="#" target="_blank">Telegram</a>
+            </div>
+          </div>
+        </div>
+      </td>
+    </tr>
+  </table>
+</body>
+
+</html>
