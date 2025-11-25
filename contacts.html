@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Контакти - Diamond</title>
+  <title>Контакти - Diamond Hotel</title>
   <link rel="stylesheet" href="styles/index.css">
 </head>
 
@@ -13,8 +13,8 @@
     <tr>
       <td colspan="2" class="header">
         <div class="logo-section">
-          <div class="logo">💎 DIAMOND</div>
-          <p class="tagline">Ювелірна Майстерня Преміум-Класу</p>
+          <div class="logo">🏨 DIAMOND HOTEL</div>
+          <p class="tagline">Готель Преміум-Класу у Серці Міста</p>
         </div>
       </td>
     </tr>
@@ -32,7 +32,7 @@
 
     <tr>
       <td class="main-content" colspan="2">
-        <h1>Контакти та Замовлення</h1>
+        <h1>Контакти та Бронювання</h1>
 
         <table class="contact-layout">
           <tr>
@@ -50,18 +50,17 @@
 
               <div class="info-block">
                 <h3>📧 Email</h3>
-                <p>info@diamond.ua<br>orders@diamond.ua</p>
+                <p>reservations@diamondhotel.ua<br>info@diamondhotel.ua</p>
               </div>
 
               <div class="info-block">
-                <h3>🕐 Години роботи</h3>
-                <p>Понеділок - П'ятниця: 10:00 - 20:00<br>
-                  Субота - Неділя: 11:00 - 18:00</p>
+                <h3>🕐 Рецепція</h3>
+                <p>Рецепція працює 24/7 — ми завжди раді вам допомогти</p>
               </div>
             </td>
 
             <td class="order-form">
-              <h2>Форма замовлення / відгуку</h2>
+              <h2>Форма бронювання / відгуку</h2>
               <form action="#" method="post">
                 <table class="form-table">
                   <tr>
@@ -74,29 +73,35 @@
                   </tr>
                   <tr>
                     <td><label for="email">Email *</label></td>
-                    <td><input type="email" id="email" name="email" required placeholder="your@email.com"></td>
+                    <td><input type="email" id="email" name="email" required placeholder="you@email.com"></td>
                   </tr>
                   <tr>
-                    <td><label for="service">Тип послуги</label></td>
+                    <td><label for="checkin">Дата заїзду *</label></td>
+                    <td><input type="date" id="checkin" name="checkin" required></td>
+                  </tr>
+                  <tr>
+                    <td><label for="checkout">Дата виїзду *</label></td>
+                    <td><input type="date" id="checkout" name="checkout" required></td>
+                  </tr>
+                  <tr>
+                    <td><label for="guests">Кількість гостей</label></td>
+                    <td><input type="number" id="guests" name="guests" min="1" value="2"></td>
+                  </tr>
+                  <tr>
+                    <td><label for="room">Тип номера</label></td>
                     <td>
-                      <select id="service" name="service">
-                        <option value="">Оберіть послугу</option>
-                        <option value="manufacture">Виготовлення прикрас</option>
-                        <option value="repair">Ремонт виробів</option>
-                        <option value="cutting">Огранка діамантів</option>
-                        <option value="collection">Дизайнерські колекції</option>
-                        <option value="consultation">Консультація</option>
+                      <select id="room" name="room">
+                        <option value="">Оберіть тип номера</option>
+                        <option value="standard">Standard</option>
+                        <option value="deluxe">Deluxe</option>
+                        <option value="suite">Suite</option>
                       </select>
                     </td>
                   </tr>
                   <tr>
-                    <td><label for="budget">Бюджет (грн)</label></td>
-                    <td><input type="number" id="budget" name="budget" min="0" placeholder="Орієнтовний бюджет"></td>
-                  </tr>
-                  <tr>
-                    <td><label for="message">Повідомлення *</label></td>
-                    <td><textarea id="message" name="message" rows="5" required
-                        placeholder="Опишіть ваше замовлення або залишіть відгук"></textarea></td>
+                    <td><label for="message">Особливі побажання</label></td>
+                    <td><textarea id="message" name="message" rows="5"
+                        placeholder="Напишіть побажання щодо бронювання"></textarea></td>
                   </tr>
                   <tr>
                     <td colspan="2">
@@ -108,7 +113,7 @@
                   </tr>
                   <tr>
                     <td colspan="2" style="text-align: center;">
-                      <button type="submit" class="submit-btn">Надіслати замовлення</button>
+                      <button type="submit" class="submit-btn">Забронювати</button>
                       <button type="reset" class="reset-btn">Очистити форму</button>
                     </td>
                   </tr>
